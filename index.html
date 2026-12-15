@@ -42,6 +42,16 @@ img,svg{display:block}
 /* hero */
 .hero{padding:clamp(56px,9vw,120px) 0 clamp(48px,7vw,96px)}
 .hero-in{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.9fr);gap:clamp(32px,6vw,80px);align-items:center}
+ .hero-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: linear-gradient(rgba(255, 255, 255, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .04) 1px, transparent 1px);
+    background-size: 6px 6px;
+    background-position: center top;
+    -webkit-mask-image: radial-gradient(72% 60% at 50% 26%, #000 38%, transparent 78%);
+    mask-image: radial-gradient(72% 60% at 50% 26%, #000 38%, transparent 78%);
+}
 .status{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 12px;border:1px solid var(--line-strong);border-radius:999px;font-size:14px;font-weight:550;color:var(--text)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--ok,#22c55e);box-shadow:0 0 0 0 color-mix(in srgb,var(--ok,#22c55e) 60%,transparent);animation:pulse 2.4s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
@@ -220,6 +230,7 @@ h1 em{font-style:var(--em-style,normal);color:var(--em,var(--accent-text))}
 </div></header>
 <main id="main">
 <section class="hero" id="top"><div class="wrap hero-in">
+ <div class="hero-grid"></div>
 <div class="hero-copy">
 <p class="status"><span class="dot" aria-hidden="true"></span>Open to new clients</p>
 <p class="eyebrow">Front-end and WordPress Developer · Cebu City</p>
